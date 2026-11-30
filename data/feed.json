@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:24:46.705796+00:00",
+  "generated_at": "2026-11-30T23:07:26.258179+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
@@ -65,15 +65,6 @@
       "summary": "Localizzato: 1 km W Santa Venerina (CT).",
       "level": "basso",
       "magnitude": 1.1
-    },
-    {
-      "id": "eq-47960022",
-      "timestamp": "2026-11-16T17:25:35.010000+00:00",
-      "type": "sismicita",
-      "title": "Evento sismico Ml 1.6",
-      "summary": "Localizzato: 2 km NE Bronte (CT).",
-      "level": "basso",
-      "magnitude": 1.6
     },
     {
       "id": "com-ComunicatoETNA20261012015852pdf",
