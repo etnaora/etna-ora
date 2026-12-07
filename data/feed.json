@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-06T22:57:50.262827+00:00",
+  "generated_at": "2026-12-07T02:15:28.387009+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
+    {
+      "id": "eq-48290542",
+      "timestamp": "2026-12-06T22:35:35.280000+00:00",
+      "type": "sismicita",
+      "title": "Evento sismico Ml 1.1",
+      "summary": "Localizzato: 4 km W Milo (CT).",
+      "level": "basso",
+      "magnitude": 1.1
+    },
     {
       "id": "eq-48284572",
       "timestamp": "2026-12-06T02:51:14.790000+00:00",
