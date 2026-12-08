@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:39:20.627407+00:00",
+  "generated_at": "2026-12-08T12:07:38.203616+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
@@ -20,15 +20,6 @@
       "summary": "Localizzato: 10 km W Milo (CT).",
       "level": "medio",
       "magnitude": 2.1
-    },
-    {
-      "id": "eq-48059132",
-      "timestamp": "2026-11-24T08:25:23.890000+00:00",
-      "type": "sismicita",
-      "title": "Evento sismico Ml 1.5",
-      "summary": "Localizzato: 2 km SE Santa Venerina (CT).",
-      "level": "basso",
-      "magnitude": 1.5
     },
     {
       "id": "com-ComunicatoETNA20261012015852pdf",
