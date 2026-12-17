@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-17T20:38:25.524116+00:00",
+  "generated_at": "2026-12-17T23:04:39.342874+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
+    {
+      "id": "eq-48356072",
+      "timestamp": "2026-12-17T22:49:37.800000+00:00",
+      "type": "sismicita",
+      "title": "Evento sismico Ml 2.4",
+      "summary": "Localizzato: 8 km SE Bronte (CT).",
+      "level": "medio",
+      "magnitude": 2.4
+    },
     {
       "id": "eq-48335972",
       "timestamp": "2026-12-14T10:31:03.480000+00:00",
