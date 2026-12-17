@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:50:51.862112+00:00",
+  "generated_at": "2026-12-17T02:56:54.300855+00:00",
   "source": "NASA FIRMS (VIIRS_SNPP_NRT) — https://firms.modaps.eosdis.nasa.gov",
   "status": "quiete",
   "notes": "Nessuna anomalia termica rilevata dal satellite nelle ultime 24 ore.",
@@ -7,5 +7,5 @@
   "hotspot_count_24h": 0,
   "points": [],
   "stale": false,
-  "last_success_at": "2026-12-16T22:50:51.862112+00:00"
+  "last_success_at": "2026-12-17T02:56:54.300855+00:00"
 }
