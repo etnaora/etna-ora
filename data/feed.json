@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-19T10:57:38.532672+00:00",
+  "generated_at": "2026-12-19T14:27:31.280813+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
+    {
+      "id": "eq-48368842",
+      "timestamp": "2026-12-19T13:51:21.110000+00:00",
+      "type": "sismicita",
+      "title": "Evento sismico Ml 1.1",
+      "summary": "Localizzato: Sant'Alfio (CT).",
+      "level": "basso",
+      "magnitude": 1.1
+    },
     {
       "id": "eq-48356072",
       "timestamp": "2026-12-17T22:49:37.800000+00:00",
