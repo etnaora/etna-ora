@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:48:59.040784+00:00",
+  "generated_at": "2026-12-20T23:03:43.273665+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
@@ -29,15 +29,6 @@
       "summary": "Localizzato: 2 km SW Santa Maria di Licodia (CT).",
       "level": "medio",
       "magnitude": 2.1
-    },
-    {
-      "id": "eq-48290542",
-      "timestamp": "2026-12-06T22:35:35.280000+00:00",
-      "type": "sismicita",
-      "title": "Evento sismico Ml 1.1",
-      "summary": "Localizzato: 4 km W Milo (CT).",
-      "level": "basso",
-      "magnitude": 1.1
     },
     {
       "id": "com-ComunicatoETNA20261012015852pdf",
