@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:53:25.423241+00:00",
+  "generated_at": "2026-12-28T20:58:35.149354+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
@@ -47,15 +47,6 @@
       "summary": "Localizzato: 8 km SE Bronte (CT).",
       "level": "medio",
       "magnitude": 2.4
-    },
-    {
-      "id": "eq-48335972",
-      "timestamp": "2026-12-14T10:31:03.480000+00:00",
-      "type": "sismicita",
-      "title": "Evento sismico Ml 2.1",
-      "summary": "Localizzato: 2 km SW Santa Maria di Licodia (CT).",
-      "level": "medio",
-      "magnitude": 2.1
     },
     {
       "id": "com-ComunicatoETNA20261012015852pdf",
