@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:51:25.082170+00:00",
+  "generated_at": "2027-01-01T03:15:22.888950+00:00",
   "source": "INGV Osservatorio Etneo — webservice FDSN event (CC-BY 4.0)",
   "max_items": 25,
   "items": [
@@ -38,15 +38,6 @@
       "summary": "Localizzato: Sant'Alfio (CT).",
       "level": "basso",
       "magnitude": 1.1
-    },
-    {
-      "id": "eq-48356072",
-      "timestamp": "2026-12-17T22:49:37.800000+00:00",
-      "type": "sismicita",
-      "title": "Evento sismico Ml 2.4",
-      "summary": "Localizzato: 8 km SE Bronte (CT).",
-      "level": "medio",
-      "magnitude": 2.4
     },
     {
       "id": "com-ComunicatoETNA20261012015852pdf",
